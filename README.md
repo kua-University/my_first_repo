@@ -8,15 +8,15 @@ This is my GitHub project.     //I created a branch
 
 ### Use Case Diagram
 
-!\[Use Case](diagrams/use-case-diagram.png)
+!\[Use Case](use-case-diagram.png.png)
 
 
 ### Class Diagram
 
-!\[Class Diagram](diagrams/class-diagrams.png)
+!\[Class Diagram](diagrams/class-diagram.png.png)
 
 
 ### Activity Diagram
 
-!\[Activity Diagram](diagrams/activity-diagrmas.png)
+!\[Activity Diagram](diagrams/activity-diagram.png.png)
 
